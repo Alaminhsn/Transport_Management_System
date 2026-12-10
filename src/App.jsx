@@ -1,4 +1,3 @@
-
 import Home from "./pages/Home";
 import About from "./pages/About";
 import { Routes, Route } from "react-router-dom";
@@ -29,7 +28,6 @@ import TDashboard from "./pages/Trainee/Dashboard";
 const App = () => {
   return (
     <Routes>
-
       {/* MAIN WEBSITE */}
       <Route
         path="/"
@@ -98,7 +96,11 @@ const App = () => {
       />
 
       {/* LOGIN */}
-      <Route path="/login" element={<Login />} />
+      <Route path="/login" element={ <>
+            <Navbar />
+          <Login />
+            <Footer />
+          </>} />
 
       {/* ADMIN DASHBOARD */}
       <Route path="/admin/dashboard" element={<Dashboard />} />
@@ -113,7 +115,6 @@ const App = () => {
       {/* TRAINEE DASHBOARD */}
       <Route path="/trainee/dashboard" element={<TDashboard />} />
       <Route path="/trainee/profile" element={<Profile />} />
-
     </Routes>
   );
 };

@@ -1,4 +1,5 @@
-
+import "./about.css";
+import bannerImage from "../assets/banner.png";
 const About = () => {
   return (
     <>
@@ -31,11 +32,9 @@ const About = () => {
 
             <div className="col-md-6">
               <div className="about-image-wrapper">
-                <img
-                  src="/src/assets/banner.png"
+                <img src={bannerImage}
                   alt="NIYD Transportation Bus"
-                  className="about-bus-img"
-                />
+                  className="about-bus-img"/>
                 
               </div>
             </div>

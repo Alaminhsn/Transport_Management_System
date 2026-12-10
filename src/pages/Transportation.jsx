@@ -1,6 +1,5 @@
-
 import { Link } from "react-router-dom";
-
+import bannerImage from "../assets/banner.png";
 const Transportation = () => {
   return (
     <>
@@ -20,11 +19,11 @@ const Transportation = () => {
           </div>
 
           <div className="transport-hero-image">
-            <img
-              src="/src/assets/banner.png"
-              alt="NIYD Transportation Bus"
-            />
-          </div>
+  <img
+    src={bannerImage}
+    alt="NIYD Transportation Bus"
+  />
+</div>
         </div>
       </section>
 
@@ -43,7 +42,7 @@ const Transportation = () => {
             <div className="col-md-6">
               <div className="transport-card">
                 <img
-                  src="/images/niyd-bus.jpg"
+                  src={bannerImage}
                   alt="NIYD Bus"
                 />
                 <div className="transport-card-body">
@@ -59,7 +58,7 @@ const Transportation = () => {
             <div className="col-md-6">
               <div className="transport-card">
                 <img
-                  src="/images/niyd-bus.jpg"
+                  src={bannerImage}
                   alt="Bus Service"
                 />
                 <div className="transport-card-body">

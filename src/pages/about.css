@@ -1,0 +1,371 @@
+
+/* =========================
+   ABOUT HERO SECTION
+========================= */
+
+.about-hero {
+   background: linear-gradient(120deg, #103F91, #1769C2);
+  color: #fff;
+  padding: 65px 0 70px;
+  position: relative;
+  overflow: hidden;
+}
+.about-hero::after {
+  content: "";
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+  top: -180px;
+  right: -60px;
+}
+
+.about-hero-content {
+  max-width: 650px;
+}
+
+.about-label {
+  display: inline-block;
+  color: #FFA133;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.about-hero h1 {
+  color: #ffffff;
+  font-size: 45px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.about-hero p {
+  color: #e2e8f0;
+  font-size: 17px;
+  line-height: 1.8;
+  max-width: 550px;
+}
+
+.hero-line {
+  width: 75px;
+  height: 4px;
+  background: #FFA133;
+  border-radius: 5px;
+  margin-top: 25px;
+}
+
+/* =========================
+   SECTION HEADING
+========================= */
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.section-heading > span {
+  color: #FFA133;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.section-heading h2 {
+  color: #102A43;
+  font-size: 34px;
+  font-weight: 700;
+  margin-top: 10px;
+  margin-bottom: 15px;
+}
+
+.heading-line {
+  width: 65px;
+  height: 4px;
+  background: #FFA133;
+  border-radius: 5px;
+  margin: 0 auto;
+}
+
+.section-heading p {
+  color: #64748b;
+  margin-top: 18px;
+  font-size: 15px;
+}
+
+/* =========================
+   ABOUT SYSTEM
+========================= */
+
+.about-system {
+  padding: 90px 0;
+  background: #ffffff;
+}
+
+.about-content {
+  margin-top: 20px;
+}
+
+.about-image-wrapper {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 12px 35px rgba(16, 42, 67, 0.12);
+}
+
+.about-bus-img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.about-image-wrapper:hover .about-bus-img {
+  transform: scale(1.05);
+}
+
+.about-text {
+  padding: 10px 5px;
+}
+
+.about-text h3 {
+  color: #102A43;
+  font-size: 31px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+
+.about-text h3 span {
+  color: #1765C0;
+}
+
+.about-text p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 25px;
+}
+
+/* Features */
+
+.about-features {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.about-features > div {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 13px 15px;
+  background: #f4f8fc;
+  border-left: 3px solid #FFA133;
+  border-radius: 7px;
+  color: #102A43;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.about-features > div:hover {
+  background: #eaf2fa;
+  transform: translateX(5px);
+}
+
+.feature-number {
+  color: #1765C0;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+/* =========================
+   MISSION & VISION
+========================= */
+
+.mission-vision {
+  padding: 85px 0;
+  background: #f4f8fc;
+}
+
+.mission-card {
+  position: relative;
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 13px;
+  height: 100%;
+  border: 1px solid #e5edf5;
+  box-shadow: 0 8px 25px rgba(16, 42, 67, 0.05);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.mission-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 35px rgba(16, 42, 67, 0.12);
+}
+
+.card-top {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.mission-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff1df;
+  color: #e88a13;
+  border-radius: 12px;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.card-top > span {
+  color: #1765C0;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.mission-card h4 {
+  color: #102A43;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.mission-card p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.card-bottom-line {
+  width: 55px;
+  height: 4px;
+  background: #FFA133;
+  border-radius: 5px;
+}
+
+.vision-card .mission-icon {
+  background: #e7f1ff;
+  color: #1765C0;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 991px) {
+
+  .about-hero {
+    min-height: 320px;
+  }
+
+  .about-hero h1 {
+    font-size: 38px;
+  }
+
+  .about-system,
+  .mission-vision {
+    padding: 70px 0;
+  }
+
+  .about-bus-img {
+    height: 330px;
+  }
+
+  .about-text h3 {
+    font-size: 27px;
+  }
+
+}
+
+@media (max-width: 767px) {
+
+  .about-hero {
+    min-height: 280px;
+    padding: 55px 0;
+    background-position: center;
+  }
+
+  .about-hero h1 {
+    font-size: 32px;
+  }
+
+  .about-hero p {
+    font-size: 15px;
+  }
+
+  .about-system,
+  .mission-vision {
+    padding: 55px 0;
+  }
+
+  .section-heading {
+    margin-bottom: 35px;
+  }
+
+  .section-heading h2 {
+    font-size: 28px;
+  }
+
+  .about-bus-img {
+    height: 280px;
+  }
+
+  .about-text {
+    padding-top: 10px;
+  }
+
+  .about-text h3 {
+    font-size: 26px;
+  }
+
+  .mission-card {
+    padding: 28px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .about-hero h1 {
+    font-size: 28px;
+  }
+
+  .about-hero p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .section-heading h2 {
+    font-size: 25px;
+  }
+
+  .about-bus-img {
+    height: 230px;
+  }
+
+  .about-text h3 {
+    font-size: 23px;
+  }
+
+  .mission-card h4 {
+    font-size: 21px;
+  }
+
+  .mission-card {
+    padding: 23px;
+  }
+
+}
