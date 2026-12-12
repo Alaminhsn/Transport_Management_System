@@ -115,6 +115,7 @@ const App = () => {
       {/* TRAINEE DASHBOARD */}
       <Route path="/trainee/dashboard" element={<TDashboard />} />
       <Route path="/trainee/profile" element={<Profile />} />
+      <Route path="*" element={<h2>404 - Page Not Found</h2>} />
     </Routes>
   );
 };

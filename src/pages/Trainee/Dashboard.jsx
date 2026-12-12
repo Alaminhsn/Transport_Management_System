@@ -172,7 +172,7 @@ const TDashboard = () => {
             id="dashboard"
             className="p-4 rounded text-white mb-4"
             style={{
-              background: "linear-gradient(120deg, #1765C0, #3987DC)",
+              background: "linear-gradient(120deg, #020930, #FF5A1F)",
             }}
           >
             <h3>Hello, {trainee.name}!</h3>

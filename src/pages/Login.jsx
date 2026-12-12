@@ -132,7 +132,7 @@ const Login = () => {
                   Email Address / Trainee ID
                 </label>
 
-                <div className="">
+                <div className="login-input-group">
                   <i className="bi bi-person"></i>
 
                   <input
@@ -159,7 +159,7 @@ const Login = () => {
                   </label>
                 </div>
 
-                <div className="">
+                <div className="login-input-group">
                   <i className="bi bi-lock"></i>
 
                   <input
